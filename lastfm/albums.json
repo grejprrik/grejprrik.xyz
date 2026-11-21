@@ -3,38 +3,6 @@
     "album": [
       {
         "artist": {
-          "url": "https://www.last.fm/music/Sublime",
-          "name": "Sublime",
-          "mbid": "dc39fca5-3b00-45b7-a8f7-1ec47d1433ff"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/41035efdd80afecde40410c7c5e0e739.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/41035efdd80afecde40410c7c5e0e739.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/41035efdd80afecde40410c7c5e0e739.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/41035efdd80afecde40410c7c5e0e739.jpg"
-          }
-        ],
-        "mbid": "",
-        "url": "https://www.last.fm/music/Sublime/40oz.+To+Freedom",
-        "playcount": "21",
-        "@attr": {
-          "rank": "1"
-        },
-        "name": "40oz. To Freedom"
-      },
-      {
-        "artist": {
           "url": "https://www.last.fm/music/Oasis",
           "name": "Oasis",
           "mbid": ""
@@ -59,83 +27,19 @@
         ],
         "mbid": "",
         "url": "https://www.last.fm/music/Oasis/(What%27s+The+Story)+Morning+Glory%3F+(Remastered)",
-        "playcount": "3",
+        "playcount": "1",
         "@attr": {
-          "rank": "2"
+          "rank": "1"
         },
         "name": "(What's The Story) Morning Glory? (Remastered)"
-      },
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/Crimpshrine",
-          "name": "Crimpshrine",
-          "mbid": "16615a4c-ccb6-4ea8-9617-e3e0d71f51a9"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/ab751b3a5b5241f185260ab34281a376.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/ab751b3a5b5241f185260ab34281a376.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/ab751b3a5b5241f185260ab34281a376.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ab751b3a5b5241f185260ab34281a376.jpg"
-          }
-        ],
-        "mbid": "29ba5d8a-e6cd-4507-adef-eeded7533d18",
-        "url": "https://www.last.fm/music/Crimpshrine/Duct+Tape+Soup",
-        "playcount": "2",
-        "@attr": {
-          "rank": "3"
-        },
-        "name": "Duct Tape Soup"
-      },
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/Green+Day",
-          "name": "Green Day",
-          "mbid": "084308bd-1654-436f-ba03-df6697104e19"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/5bcb675866706c229ad9f77188b8ac44.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/5bcb675866706c229ad9f77188b8ac44.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/5bcb675866706c229ad9f77188b8ac44.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5bcb675866706c229ad9f77188b8ac44.jpg"
-          }
-        ],
-        "mbid": "111fa0e4-567f-4b5f-a206-78f5e01de265",
-        "url": "https://www.last.fm/music/Green+Day/American+Idiot",
-        "playcount": "2",
-        "@attr": {
-          "rank": "4"
-        },
-        "name": "American Idiot"
       }
     ],
     "@attr": {
       "user": "grejprrik",
-      "totalPages": "4",
+      "totalPages": "1",
       "page": "1",
-      "total": "15",
-      "perPage": "4"
+      "perPage": "4",
+      "total": "1"
     }
   }
 }
