@@ -1,45 +1,12 @@
 {
   "topalbums": {
-    "album": [
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/Oasis",
-          "name": "Oasis",
-          "mbid": ""
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/8ed97f09389f00ad1fd0e898209d46f0.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/8ed97f09389f00ad1fd0e898209d46f0.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/8ed97f09389f00ad1fd0e898209d46f0.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8ed97f09389f00ad1fd0e898209d46f0.jpg"
-          }
-        ],
-        "mbid": "",
-        "url": "https://www.last.fm/music/Oasis/(What%27s+The+Story)+Morning+Glory%3F+(Remastered)",
-        "playcount": "1",
-        "@attr": {
-          "rank": "1"
-        },
-        "name": "(What's The Story) Morning Glory? (Remastered)"
-      }
-    ],
+    "album": [],
     "@attr": {
       "user": "grejprrik",
-      "totalPages": "1",
+      "totalPages": "0",
       "page": "1",
       "perPage": "4",
-      "total": "1"
+      "total": "0"
     }
   }
 }
