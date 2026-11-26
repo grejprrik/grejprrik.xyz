@@ -14,6 +14,8 @@
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
     <link href="https://cdnjs.cloudflare.com" rel="preconnect">
+    <link href="https://coverartarchive.org" rel="preconnect">
+    <link href="https://archive.org" rel="preconnect">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet"></noscript>
     <link href="https://discord.com" rel="dns-prefetch">
@@ -802,7 +804,7 @@
             const grid = document.querySelector(".music-grid");
             if (!grid) return;
             grid.replaceChildren();
-            albums.slice(0, 4).forEach(album => {
+            albums.slice(0, 4).forEach((album, index) => {
                 const card = document.createElement("div");
                 card.className = "music-card";
                 const label = `${album.artist} - ${album.name}`;
@@ -813,6 +815,9 @@
                     img.alt = label;
                     img.title = `${label} (${album.listen_count} listens this week)`;
                     img.className = "music-cover";
+                    img.fetchPriority = index === 0 ? "high" : "auto";
+                    img.loading = index === 0 ? "eager" : "lazy";
+                    img.decoding = "async";
                     img.addEventListener("error", () => {
                         img.remove();
                         card.textContent = label;
