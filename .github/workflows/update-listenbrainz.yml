@@ -1,4 +1,4 @@
-name: Update Last.fm albums
+name: Update ListenBrainz albums
 
 on:
   workflow_dispatch:
@@ -6,6 +6,7 @@ on:
     - cron: '0 */6 * * *'
 
 permissions:
+  actions: write
   contents: write
 
 jobs:
@@ -20,19 +21,26 @@ jobs:
         with:
           node-version: 20
 
-      - name: Fetch Last.fm albums
-        env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-        run: node scripts/fetch-lastfm-albums.mjs
+      - name: Fetch weekly ListenBrainz albums
+        run: node scripts/fetch-listenbrainz-albums.mjs
 
       - name: Commit refreshed data
+        id: refresh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lastfm/albums.json
+          git add listenbrainz/albums.json
           if git diff --cached --quiet; then
             echo "No album changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "Refresh Last.fm albums"
+            git commit -m "Refresh ListenBrainz albums"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Deploy updated site
+        if: steps.refresh.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main

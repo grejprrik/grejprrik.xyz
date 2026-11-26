@@ -485,6 +485,12 @@
             min-width: 120px;
             min-height: 120px;
             overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px;
+            text-align: center;
+            font-size: 11px;
         }
 
         .music-cover { width: 100%; height: 100%; object-fit: cover; }
@@ -670,9 +676,9 @@
         </div>
 
         <!-- Music Window -->
-        <div class="window" id="window-music" data-title="Last.fm Player" data-icon="">
+        <div class="window" id="window-music" data-title="ListenBrainz" data-icon="">
             <div class="title-bar">
-                <div class="title-bar-text">Last.fm Player</div>
+            <div class="title-bar-text">ListenBrainz</div>
                 <div class="title-bar-controls"><button data-action="close">×</button></div>
             </div>
             <div class="window-body">
@@ -708,9 +714,9 @@
                     <img src="https://cdn.simpleicons.org/github" width="20" height="20" alt="">
                     GitHub
                 </a>
-                <a href="https://www.last.fm/user/grejprrik" target="_blank" rel="noopener noreferrer" class="start-menu-item">
-                    <img src="https://cdn.simpleicons.org/lastdotfm/ff4d4d" width="20" height="20" alt="">
-                    Last.fm
+                <a href="https://listenbrainz.org/user/grejprrik" target="_blank" rel="noopener noreferrer" class="start-menu-item">
+                    <img src="https://listenbrainz.org/favicon.ico" width="20" height="20" alt="">
+                    ListenBrainz
                 </a>
                 <a href="https://www.instagram.com/grejprrik.xyz" target="_blank" rel="noopener noreferrer" class="start-menu-item">
                     <img src="https://cdn.simpleicons.org/instagram" width="20" height="20" alt="">
@@ -769,31 +775,55 @@
             }
         }
 
-        // Last.fm
+        // ListenBrainz
         async function updateAlbums() {
             try {
-                const res = await fetch('./lastfm/albums.json?ts=' + Date.now());
-                if (!res.ok) throw new Error(`Last.fm data request failed with status ${res.status}`);
+                const res = await fetch('./listenbrainz/albums.json?ts=' + Date.now());
+                if (!res.ok) throw new Error(`ListenBrainz data request failed with status ${res.status}`);
                 const data = await res.json();
-                if (!data?.topalbums?.album) return;
-                let albums = data.topalbums.album;
-                if (!Array.isArray(albums)) albums = [albums];
+                if (!Array.isArray(data?.albums)) return;
+                const albums = data.albums;
                 renderAlbums(albums);
-                localStorage.setItem("lastfm_cache", JSON.stringify(albums));
+                localStorage.setItem("listenbrainz_cache", JSON.stringify(albums));
             } catch (e) {
-                console.warn("Last.fm data error:", e);
-                const cache = localStorage.getItem("lastfm_cache");
-                if (cache) renderAlbums(JSON.parse(cache));
+                console.warn("ListenBrainz data error:", e);
+                const cache = localStorage.getItem("listenbrainz_cache");
+                if (cache) {
+                    try {
+                        renderAlbums(JSON.parse(cache));
+                    } catch (cacheError) {
+                        console.warn("ListenBrainz cache error:", cacheError);
+                    }
+                }
             }
         }
 
         function renderAlbums(albums) {
             const grid = document.querySelector(".music-grid");
             if (!grid) return;
-            grid.innerHTML = albums.map(a => {
-                const img = a.image.find(i => i.size === "extralarge")?.["#text"] || a.image[a.image.length-1]?.["#text"];
-                return img ? `<div class="music-card"><img src="${img}" class="music-cover" title="${a.artist.name} - ${a.name}"></div>` : "";
-            }).join("");
+            grid.replaceChildren();
+            albums.slice(0, 4).forEach(album => {
+                const card = document.createElement("div");
+                card.className = "music-card";
+                const label = `${album.artist} - ${album.name}`;
+
+                if (album.cover_art_url) {
+                    const img = document.createElement("img");
+                    img.src = album.cover_art_url;
+                    img.alt = label;
+                    img.title = `${label} (${album.listen_count} listens this week)`;
+                    img.className = "music-cover";
+                    img.addEventListener("error", () => {
+                        img.remove();
+                        card.textContent = label;
+                    }, { once: true });
+                    card.appendChild(img);
+                } else {
+                    card.textContent = label;
+                }
+
+                grid.appendChild(card);
+            });
         }
 
         // Clock

@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "python3 -m http.server 4173",
     "start": "python3 -m http.server 4173",
-    "build": "node scripts/fetch-lastfm-albums.mjs",
+    "build": "node scripts/fetch-listenbrainz-albums.mjs",
     "preview": "python3 -m http.server 4173",
     "astro": "python3 -m http.server 4173"
   },

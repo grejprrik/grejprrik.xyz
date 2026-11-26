@@ -1,0 +1,28 @@
+{
+  "albums": [
+    {
+      "artist": "Underworld",
+      "name": "1992–2012: The Anthology",
+      "listen_count": 10,
+      "cover_art_url": "https://coverartarchive.org/release/5ca5203d-98fe-4133-a95c-e76395313934/front-250"
+    },
+    {
+      "artist": "Shades of Rhythm",
+      "name": "The Album",
+      "listen_count": 9,
+      "cover_art_url": "https://coverartarchive.org/release/eaf66b67-c005-42c7-a33f-8f7c4f81f0df/front-250"
+    },
+    {
+      "artist": "The Prodigy",
+      "name": "Music for the Jilted Generation",
+      "listen_count": 6,
+      "cover_art_url": "https://coverartarchive.org/release/b2ac073a-4b6b-3fb2-95e7-c3434792b46a/front-250"
+    },
+    {
+      "artist": "Dry Cell",
+      "name": "Disconnected",
+      "listen_count": 5,
+      "cover_art_url": "https://coverartarchive.org/release/f0270891-0404-4aff-8e69-c661088a98bd/front-250"
+    }
+  ]
+}
