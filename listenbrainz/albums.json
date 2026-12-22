@@ -3,26 +3,26 @@
     {
       "artist": "Sublime",
       "name": "40 oz. to Freedom",
-      "listen_count": 45,
+      "listen_count": 14,
       "cover_art_url": "https://coverartarchive.org/release/2a5d5bb3-4c9b-4107-9803-725bf7571ecd/front-250"
     },
     {
-      "artist": "Meat Beat Manifesto",
-      "name": "Subliminal Sandwich",
-      "listen_count": 11,
-      "cover_art_url": "https://coverartarchive.org/release/13f96708-b44d-37ad-9edc-0bdc3aa7a675/front-250"
+      "artist": "Tommy Tutone",
+      "name": "Tommy Tutone 2",
+      "listen_count": 5,
+      "cover_art_url": null
     },
     {
-      "artist": "J.A.R.",
-      "name": "Nervák",
-      "listen_count": 9,
-      "cover_art_url": "https://coverartarchive.org/release/0d29ca99-2ea0-4590-bd8e-63b1afd30b21/front-250"
-    },
-    {
-      "artist": "Ph8",
-      "name": "Ph8",
+      "artist": "Tommy Tutone",
+      "name": "Tommy Tutone 2",
       "listen_count": 4,
-      "cover_art_url": "https://coverartarchive.org/release/621b8d64-d189-4d4d-8f36-0c48c09863d6/front-250"
+      "cover_art_url": "https://coverartarchive.org/release/4f4e2904-1f95-4360-8f15-38f461d17c33/front-250"
+    },
+    {
+      "artist": "The John Doe Band",
+      "name": "The John Doe Band / Far Apart Split 7\"",
+      "listen_count": 4,
+      "cover_art_url": null
     }
   ]
 }
